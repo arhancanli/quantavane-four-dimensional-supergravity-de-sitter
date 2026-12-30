@@ -1,0 +1,226 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,hmargin=2.4cm,top=1.9cm,bottom=1.9cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,url}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\R}{\mathbb R}\newcommand{\T}{\Theta}\newcommand{\tr}{\operatorname{tr}}\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\al}{\alpha}\newcommand{\ga}{\gamma}\newcommand{\sm}[1]{\bigl(\begin{smallmatrix}#1\end{smallmatrix}\bigr)}
+\emergencystretch=1.5em
+\title{\vspace{-1.9cm}De Sitter vacua of four-dimensional maximal supergravity\\with $SO(3)\times SO(3)$ symmetry are unstable}
+\author{Arhan Canli\\[2pt]\small Quantavane, \texttt{arhan@quantavane.com}}
+\date{Preprint, version 1.0, 30 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider maximal supergravity in four dimensions with an arbitrary gauging, given by an embedding tensor that satisfies the linear and the quadratic constraint. Dall'Agata and Inverso found de Sitter vacua of the $SO(4,4)$ theories with arbitrarily light tachyons and asked for a no-go theorem for metastable de Sitter vacua, or for an example. We prove such a theorem under a symmetry assumption. Let a critical point of the scalar potential be invariant under the group $SO(3)\times SO(3)$ under which the eight gravitini form two copies of $(2,2)$. If the potential is positive there, then the mass matrix has a negative eigenvalue, already on the six invariant scalar fields. The de Sitter vacua of this theory that we have found in the literature have this symmetry. Not all have it: in the $SO(6,2)$ theories we found others numerically in separate work. The proof is by hand, except that a program with exact integers confirms one list of quadratic equations. The invariant part of the embedding tensor contains vectors that can be tilted against each other, and the potential is a quadratic polynomial in the tilt. By the example of Dall'Agata and Inverso the negative eigenvalue has no uniform bound. We also list all critical points with this symmetry and positive potential: the known points of the $SO(4,4)$ and $SO(5,3)$ theories, the family of Dall'Agata and Inverso, and one more family in the $SO(4,4)$ theories, for a small range of the deformation parameter. Without the symmetry the question remains open. The paper has not been peer reviewed.
+\end{abstract}
+
+\section{The question and the result}
+\subsection{The question}
+Supergravity in four dimensions with 32 supercharges has 70 scalar fields, and a gauging gives them a potential $V$. A critical point with $V>0$ is a de Sitter vacuum of the classical theory. All examples that we have found in the literature have tachyons. Dall'Agata and Inverso \cite{DI2} found examples whose tachyons are as light as one likes, and wrote that this ``makes even more compelling a more general analysis, which could provide a no-go theorem for meta-stable de Sitter vacua, or finally provide examples of meta-stable vacua in the maximally symmetric theory''. We prove a no-go theorem under the symmetry of their own family, for every gauging. The method, to fix a symmetry and to solve for all gaugings, is that of Borghese, Guarino and Roest \cite{BGR1,BGR2}. The six scalar fields with this symmetry were studied before by Kodama and Nozawa \cite{KN2} for two gauge groups. Section~\ref{known} says what is due to whom.
+
+The maximal compact subgroup of $E_{7(7)}$ is $SU(8)/\{\pm1\}$; as usual we write $SU(8)$ for it. Let $H\cong SO(3)\times SO(3)$ be the image in it of $SU(2)\times SU(2)$ acting by $\mathbf8=(\mathbf2,\mathbf2)\oplus(\mathbf2,\mathbf2)$, where $\mathbf8$ is the representation of the gravitini, and let $\T$ in the $\mathbf{912}$ of $E_{7(7)}$ be the embedding tensor. We call a critical point $\phi$ \emph{$H$-invariant} if the group of all $g\in E_{7(7)}$ with $g\T=\T$ and $g\phi=\phi$ contains a conjugate of $H$. This holds if the residual gauge group contains such a group $SO(3)\times SO(3)$, but $H$ need not be a part of the gauge group.
+
+\begin{theorem}\label{B} Consider maximal supergravity in four dimensions with any embedding tensor that satisfies the linear and the quadratic constraint (without a gauging of the trombone symmetry). Let $\phi$ be an $H$-invariant critical point of the potential with $V(\phi)>0$. Then the matrix of second derivatives of $V$ at $\phi$ has a negative eigenvalue on the six $H$-invariant scalar fields. In particular the vacuum $\phi$ has a tachyon.\end{theorem}
+
+\paragraph{What is not shown.} Nothing is said about critical points without this symmetry or with another group $SO(3)\times SO(3)$ in $SU(8)$. Not every critical point with $V>0$ has this symmetry, and $SO(4,4)$ and $SO(5,3)$ are not the only gauge groups with such points: in the $SO(6,2)$ theories with a dyonic parameter we found some numerically \cite{C1}. They are invariant under a diagonal $SO(3)$, and by Theorem~\ref{C} they are not $H$-invariant. In \cite{C1} we also show, partly with computer assistance, that in the $SO(8)$, $SO(6,2)$ and $SO(4,4)$ theories every critical point with $V>0$ that is invariant under $SO(3)\times\mathbb Z_2$, with gravitini $3+3+1+1$, has a tachyon. For $SO(4,4)$ the two results overlap, and neither contains the other: Theorem~\ref{B} assumes a larger continuous symmetry, but it holds for every gauging, and its proof is by hand. Whether maximal supergravity in four dimensions has a metastable de Sitter vacuum remains open. Everything here is about the classical theories with two derivatives.
+
+\begin{theorem}\label{C} The $H$-invariant critical points with $V>0$ of all gaugings are, up to equivalence, those of the four families {\rm(O)}, {\rm(F)}, {\rm(I)}, {\rm(II)} of Section~\ref{list}. They belong to the theories with gauge groups $SO(4,4)$ and $SO(5,3)$.\end{theorem}
+
+\subsection{What was known}\label{known}
+\emph{The vacua.} The de Sitter vacua with residual groups $SO(4)\times SO(4)$ and $SO(5)\times SO(3)$ of the gauge groups $SO(4,4)$ and $SO(5,3)$, and their instability, have been known for a long time, see \cite{HW,KLPS,DI1} (\cite{HW} and \cite{KLPS} are cited here from \cite{DI1,DI2,BGR1}). The family (I) below is due to Dall'Agata and Inverso \cite{DI2}. These vacua are $H$-invariant. Kodama and Nozawa \cite{KN2} write that no de Sitter critical points had been found for other gauge groups, and in the later literature that we have read we have found none, apart from the numerical points of $SO(6,2)$ in our preprint \cite{C1}. This is a statement about the literature, not about the theory.
+
+\emph{The method.} To move the critical point to the origin and to solve for the embedding tensor is the approach of \cite{DGR,DI1}. Borghese, Guarino and Roest used it to classify critical points with a given symmetry for \emph{all} gaugings: completely for the group $G_2$, where $V<0$ \cite{BGR1}, and for $SO(4)$, which is our $H$ up to $\pm1$, together with an additional discrete group $D_4$ \cite{BGR2}. In the second case they find a one-parameter family that connects vacua of the $SO(8)$, $SO(6,2)$ and $SO(4,4)$ theories and contains the vacua of \cite{DI2}. We drop the discrete group. Kodama and Nozawa \cite{KN1} classified, for gaugings of $SL(8)$ type, all critical points that $SL(8,\R)$ can move to the origin; the only de Sitter vacua among them are those of $SO(4,4)$ and $SO(5,3)$, and they are unstable. A necessary condition for stability in all gaugings is given by Borghese, Linares and Roest \cite{BLR}. The thesis of S.~Bielleman \cite{Bi} looks for a direction in the space of all scalars, built from the fermion mass matrices, that is always unstable, and reports counterexamples to all directions that were tried. The thesis of R.~Klein \cite{Kl} studies $SO(p,q)$ theories; for $SO(5,3)$ with residual symmetry $SO(5)\times SO(2)$ or $SO(4)\times SO(3)$ only the origin is found, for every $c$.
+
+\emph{The same six scalar fields.} Kodama and Nozawa \cite{KN2} studied the six $H$-invariant scalars for the gauge groups $SO(4,4)$ and $SO(5,3)$. They found the potential in closed form and looked for critical points by a numerical scan. For $SO(5,3)$ they report only the origin, in agreement with Theorem~\ref{C}, and for $SO(4,4)$ the origin and the point of \cite{DI2} (Section~3.5 there). The points of the family (II) below are not among these. They are critical points of the same printed potential, equation (3.41) of \cite{KN2}. For example, at $c=\tan0.3341$ the point lies in their variables at $x_2=-0.3420$, $\mu=(-1.2028,1.3573,-0.1545)$, $\theta=(2.3566,1.4031,2.6104)$, with $V=1.30564$ in units of the value at the origin; this can be checked by substitution (program \texttt{published.py}). Theorem~\ref{B} does not depend on these points.
+
+\emph{What this paper adds.} We have not found Theorem~\ref{B}, the completeness of the list in Theorem~\ref{C}, or the family (II) in the literature. Our search of the literature is described at the end, with its gaps. We may have missed something.
+
+\subsection{The setting}
+We write $V(\phi)=V_0(L(\phi)^{-1}\T)$, where $L(\phi)\in E_{7(7)}$ represents the point $\phi$ of $E_{7(7)}/SU(8)$ and $V_0$ is the $SU(8)$-invariant quadratic form
+\[V_0(\T)=\tfrac1{672}\bigl(X_{MN}{}^RX_{MN}{}^R+7X_{MN}{}^QX_{MQ}{}^N\bigr),\qquad X_{MN}{}^P=\T_M{}^\al(t_\al)_N{}^P,\]
+see \cite{dWST2,DI2}. By covariance we move $\phi$ to the origin. Then $H\subset SU(8)$ fixes $\T$. (All conjugates of $H$ that lie in $SU(8)$ are conjugate in $SU(8)$, because the centraliser of $H$ acts transitively on the fixed points of $H$.) The quadratic constraint is $\Omega^{MN}\T_M{}^\al\T_N{}^\beta=0$.
+
+The centraliser of $H$ in $E_{7(7)}$ is $GL(3,\R)=SL(3,\R)\times\R_t$, up to finite groups. So the $H$-invariant scalars form the space $GL(3,\R)/SO(3)$ of dimension six. Since $V$ is $H$-invariant, its first derivative at an $H$-invariant point is an $H$-invariant vector, and the matrix $M$ of second derivatives commutes with $H$. So the point is critical as soon as the six derivatives in this space vanish, and the eigenvalues of $M$ on this space are eigenvalues of the full mass matrix. At a critical point the second derivative of $V$ along any curve in $GL(3,\R)$, geodesic or not, is the value of $M$ on the non-compact part of its tangent vector. It is therefore enough to find a curve or a surface in $GL(3,\R)$ on which $V$ has a negative direction. Masses are given as $m^2/|V|$, normalised so that $m^2=-\frac23|V|$ for the 70 scalars at the $SO(8)$ point.
+
+\section{The invariant embedding tensors}
+For a $3\times3$ matrix $X$ put $X_s=\frac12(X+X^T)$ and $x_k=\varepsilon_{ijk}X_{ij}/\sqrt2$, and in the same way $Y_s$ and $y$ for $Y$. We use $|X|^2=\tr XX^T$.
+\begin{lemma}\label{sector} The $H$-invariant tensors in the $\mathbf{912}$ are $(X,a,b,c,d,Y)$ with traceless $3\times3$ matrices $X,Y$ and $a,b,c,d\in\R^3$, together $28$ dimensions. An element $(g,t)$ of $SL(3,\R)\times\R_t$ acts by
+\[X\to e^{-3t}gXg^{-1},\ a\to e^{-t}ga,\ b\to e^{-t}g^{-T}b,\ c\to e^{t}gc,\ d\to e^{t}g^{-T}d,\ Y\to e^{3t}gYg^{-1}.\]
+The potential at the origin is
+\begin{equation}\label{V}V=\tfrac14(|X_s|^2+|Y_s|^2)-\tfrac18(|a|^2+|b|^2+|c|^2+|d|^2)+\tfrac34(a\!\cdot\! b+c\!\cdot\! d)+\tfrac{\sqrt6}{4}\bigl(x\!\cdot\!(d-c)+y\!\cdot\!(a-b)\bigr).\end{equation}
+The quadratic constraint is equivalent to: $X$ and $Y$ are proportional; $a\times c=b\times d=0$;
+\begin{equation}\label{Q}\begin{gathered}Xa=Xc=Ya=Yc=0,\qquad X^Tb=X^Td=Y^Tb=Y^Td=0,\\ad^T=cb^T,\qquad XY=\tfrac13\bigl(ad^T-(a\cdot d)\mathbf 1\bigr).\end{gathered}\end{equation}
+\end{lemma}
+The proof is in Section~\ref{proofsector}. Three maps preserve (\ref{V}) and (\ref{Q}):
+\begin{align*}\text{(S1)}\ &(X,a,b,c,d,Y)\mapsto(X^T,b,a,d,c,Y^T),&\text{(S2)}\ &(X,a,b,c,d,Y)\mapsto(-Y,c,d,a,b,-X),\\
+\text{(S3)}\ &(X,a,b,c,d,Y)\mapsto(-X,a,b,-c,-d,Y).\end{align*}
+By the lemma we can write
+\begin{equation}\label{par}X=\xi Z,\quad Y=\eta Z,\quad (a,c)=(\cos\al,\sin\al)\,e,\quad(b,d)=(\cos\al,\sin\al)\,f ,\qquad p:=e\cdot f,\end{equation}
+with $Z=0$ if $X=Y=0$. (If $e,f\neq0$, the angle is the same in both pairs because $ad^T=cb^T$.)
+
+\begin{lemma}\label{G} If in some orthonormal basis $Z$ is strictly upper triangular, $e\parallel e_1$ and $f\parallel e_3$ {\rm(}$e=0$ or $f=0$ allowed\/{\rm)}, then $V\le0$ at a critical point.\end{lemma}
+\begin{proof} For $g=\diag(z,1,1/z)$ one finds $V=z^2V_1+z^4V_2$ with $V_2=\frac18(X_{13}^2+Y_{13}^2)\ge0$. Criticality at $z=1$ gives $V_1=-2V_2$, so $V=-V_2$.\end{proof}
+
+\section{Proof of Theorem \ref{B}}\label{proofB}
+\emph{Step 1. The case $p=0$: here $V\le0$ at every critical point.} If $e,f\ne0$, then $Ze=0$, $Z^Tf=0$, $\tr Z=0$, and Lemma~\ref{G} applies with $e_1\parallel e$, $e_3\parallel f$.
+
+If $e=f=0$, then $V(t)=\frac14(\xi^2e^{-6t}+\eta^2e^{6t})|Z_s|^2$ along $\R_t$, so $V=0$ or $\xi^2=\eta^2\neq0$. In the second case (\ref{Q}) gives $Z^2=0$, so $Z=uv^T$ with $u\perp v$, and Lemma~\ref{G} applies.
+
+Let now exactly one of $e,f$ vanish. By (S1) let $f=0$. We have $Ze=0$. If $Z$ is nilpotent, it is strictly upper triangular in an orthonormal basis with $e_1\parallel e$, and Lemma~\ref{G} applies. If not, $Z^2\neq0$, so $\xi\eta=0$ by (\ref{Q}), and by (S2) we may assume $Y=0$. With $e_1\parallel e$ let $r$ be the first row of $X$ (its first entry is $0$), $m=|r|^2/8$, and $k=-\frac{\sqrt6}4x\cdot c$. The derivatives of $V$ along $g=\diag(\rho^2,\rho^{-1},\rho^{-1})$ (at $\rho=1$, in $\ln\rho$) and along $t$ are
+\[6m-\tfrac12(|a|^2+|c|^2)+2k=0,\qquad -\tfrac32|X_s|^2+\tfrac14(|a|^2-|c|^2)-2k=0 .\]
+Since $|X_s|^2\ge4m$, their sum gives $-\frac14|a|^2-\frac34|c|^2\ge0$, so $e=0$, a contradiction: there is no critical point.
+
+\emph{Step 2. The case $p\neq0$: coordinates.} Now $Ze=0$ and $Z$ maps into $f^\perp$. Choose an oriented orthonormal basis with $f^\perp=\langle e_1,e_2\rangle$ in which the symmetric part of $Z|_{f^\perp}$ is diagonal,
+\begin{equation}\label{coord}e=(w,\sqrt q),\ q>0,\quad f=(0,p/\sqrt q),\quad Z=\begin{pmatrix}Z_0&-Z_0w/\sqrt q\\0&0\end{pmatrix},\quad Z_0=\begin{pmatrix}s&\zeta\\-\zeta&-s\end{pmatrix},\end{equation}
+with $w\in\R^2$. Put $A=\xi^2+\eta^2$ and $C=\xi\sin\al-\eta\cos\al$. Then (\ref{V}) and the last equation of (\ref{Q}) become
+\begin{gather}\label{Vred}V=\tfrac A4\Bigl[2s^2+\tfrac{|Z_0w|^2}{2q}\Bigr]-\tfrac18\Bigl[q+|w|^2+\tfrac{p^2}q-6p\Bigr]+\tfrac{\sqrt3}4\,\tfrac{C}{\sqrt q}\bigl[2\zeta(p-q)-2sw_1w_2-\zeta|w|^2\bigr],\\
+\label{R}\xi\eta(\zeta^2-s^2)=\tfrac p3\cos\al\sin\al .\end{gather}
+The elements $\sm{1&n\\0&1}$, $n\in\R^2$, and $\diag(\nu^{-1},\nu^{-1},\nu^2)$ of $SL(3,\R)$ change only $w$ and $q$, by $w\to w+\sqrt q\,n$ and $(w,q)\to(w/\nu,\nu^4q)$.
+
+\emph{Step 3. If $w\ne0$, there is a negative eigenvalue.} On the surface $w=\ell w_0$ with coordinates $(\ell,q)$ we have
+\[V=V_0(q)+\ell^2|w_0|^2L(q),\qquad L(q)=\frac{Q_1}q-\frac18-\frac{Q_2}{\sqrt q},\qquad Q_1=\frac{A|Z_0w_0|^2}{8|w_0|^2}\ge0 ,\]
+with a real constant $Q_2$. Criticality in $\ell$ gives $L=0$, so $V_{\ell\ell}=0$ and $V_{\ell q}=2|w_0|^2L'(q)$ at $\ell=1$. If $L'=0$, then $Q_2/\sqrt q=2Q_1/q$ and $L=-Q_1/q-\frac18<0$, a contradiction. So the matrix of second derivatives on the surface has determinant $-V_{\ell q}^2<0$, and it has a negative eigenvalue.
+
+\emph{Step 4. If $w=0$ and $p>0$, there is a negative eigenvalue.} Put $q=pe^{2\tau}$, $K=\frac12As^2$, $K'=\frac{\sqrt3}2C\zeta$. Then $V=K+\frac p2-\frac p2\sinh^2\tau-2\sqrt p\,K'\sinh\tau$, and where $V'=0$ we have $V''=-p\cosh^2\tau<0$.
+
+\emph{Step 5. The case $w=0$, $p<0$.} Put $q=|p|e^{2\tau}$. Then $V=K-\frac{|p|}2(1+\cosh^2\tau)-2\sqrt{|p|}\,K'\cosh\tau$. If $V'=0$ and $\tau\ne0$, then $V''=-|p|\sinh^2\tau<0$, so there is a negative eigenvalue. If $\tau=0$, we show $V\le0$. Scale $\T$ so that $p=-3$, $q=3$, and write $(\xi,\eta)=\sqrt A(\sin\ga,-\cos\ga)$, $S=\sqrt As$, $T=\sqrt A\zeta$, $\delta=\al-\ga$. Then $V=\frac12S^2-3T\cos\delta-3$. The derivatives along $\exp(r\sigma_1)\in SL(2,\R)$ acting on $f^\perp$ and along $t$, and (\ref{R}), give
+\[S(T-3\cos\delta)=0,\quad S^2\cos2\ga-2T\cos(\al+\ga)+2\cos2\al=0,\quad (T^2-S^2)\sin2\ga=\sin2\al .\]
+Let $S\neq0$. Then $T=3\cos\delta$, so $2T\cos(\al+\ga)=3(\cos2\al+\cos2\ga)$, hence $\cos2\al=(S^2-3)\cos2\ga$ and $V=\frac12S^2-T^2-3$. If $V>0$, then $S^2-3>3$ and $S^2-T^2>6$, and
+$1=\cos^22\al+\sin^22\al=(S^2-3)^2\cos^22\ga+(S^2-T^2)^2\sin^22\ga>1$, a contradiction.
+Let $S=0$. Then $P_1=T\cos\al\cos\ga$ and $P_2=T\sin\al\sin\ga$ satisfy $P_1-P_2=\cos^2\al-\sin^2\al$ and $P_1P_2=\cos^2\al\sin^2\al$, so $(P_1,P_2)=(\cos^2\al,\sin^2\al)$ or $(-\sin^2\al,-\cos^2\al)$, and $V=-3(P_1+P_2)-3\in\{-6,0\}$. This proves Theorem~\ref{B}.\qed
+
+\paragraph{How the proof works.} In Step 3 the vectors $e$ and $f$ are not parallel, and $w$ measures the tilt. The potential is constant along the line on which the tilt is scaled. So $V_{\ell\ell}=0$, and the second coordinate $q$, the volume of the plane orthogonal to $f$, always tips this line. This also explains why the tachyons of \cite{DI2} can be light: nothing keeps $V_{\ell q}$ away from zero. What does the work is that the vectors enter (\ref{V}) with a negative sign, while $Q_1$ is a square. In Steps 3 and 4 the sign of $V$ is not used, so the negative eigenvalue is there for anti-de Sitter vacua as well, where it need not mean an instability.
+
+\section{All invariant critical points with $V>0$}\label{list}
+We use (\ref{par}) and (\ref{coord}) and scale $\T$ so that $q=1$. We write $(\xi,\eta)=(\sin\ga,-\cos\ga)$ and put the factor $\sqrt A$ into $Z_0$:
+\begin{equation}\label{norm}e=(w,1),\quad f=(0,0,p),\quad Z_0=\begin{pmatrix}S&T\\-T&-S\end{pmatrix},\quad X=\sin\ga\,Z,\quad Y=-\cos\ga\,Z .\end{equation}
+Let $N=|w|^2$ and $\Pi=2w_1w_2$. The families are, with $0\le\al,|\ga|\le\pi/2$:
+\begin{center}\small\renewcommand{\arraystretch}{1.55}
+\begin{tabular}{l|l|l|l}
+&range&$p$, $w$, $S$, $T$ and $V$&angles\\\hline
+(O)&$0\le c\le1$&$p=1$, $w=0$, $S=\frac1{\sqrt3}$, $T=0$, $V=\frac23$&$\ga=\al$, $\tan\al=c$\\
+(F)&$1\le p\le3$&$w=0$, $S=0$, $T^2=\frac{4p-p^2-1}6$,&$\tan^2\al=\frac{3-p}{3p-1}$,\\
+&&$V=\frac{(p+1)^2}8$&$\tan\ga=-p\tan\al$\\
+(I)&$1+\frac2{\sqrt3}\le x<3+2\sqrt2$&$p=\frac{3x^2-2x+3}{6x-x^2-1}$, $w=\sqrt{\frac{p^2-1}2}\,(1,-1)$,&$\tan\al=cx^{-1/2}$,\\
+&&$S=\frac{(p+1)\sqrt z}2$, $T=\frac{(p-1)\sqrt z}2$,&$\tan\ga=cx^{3/2}$\\
+&&$z=\frac{(x-1)^2}{x^2+6x+1}$, $V=\frac{p(z+1)}2$&\\
+(II)&$\sqrt{\frac65}<g\le\frac2{\sqrt3}$&$p=\frac{3-g^2}{g^2-1}$, $N=p^2-1$, $\Pi=-\frac{4g}{\sqrt3(g^2-1)^2}$,&$\tan^2\ga=\frac{3+2g}{3-2g}$,\\
+&&$S^2=\frac3{3-g^2}$, $T^2=\frac{g^2}{3-g^2}$, $V=\frac{5g^2-6}{2(g^2-1)^2}$&$\tan\al=\frac{g-1}{g+1}\tan\ga$
+\end{tabular}\end{center}
+Here $S,T\ge0$, and $w$ is fixed by $N$ and $\Pi$ up to rotations and the sign of $\T$ (the rotation by $\pi$ about $(1,1,0)$ gives $w_1\leftrightarrow w_2$ and $\T\to-\T$, and $-\mathbf1\in E_{7(7)}$ changes the sign back). For (II) one can also use $5\le p<9$ as the parameter: $g^2=\frac{p+3}{p+1}$, $T^2=\frac{p+3}{2p}$, $S^2=1+T^2$, $S\Pi=-T(p+1)^2$ and $V=\frac{(9-p)(1+p)}8$. Equivalence in Theorem~\ref{C} means: up to a positive factor, up to $E_{7(7)}$, and up to the maps (S1), (S2), (S3).
+
+\paragraph{The theories.} All these tensors are gaugings of $SL(8)$ type, with $\theta=\diag(\pm1)$ and $\bar\xi=c\,\theta^{-1}$ after a duality transformation. Such a parameter $c$ was first found by Dall'Agata, Inverso and Trigiante for the gauge group $SO(8)$ \cite{DIT} (cited here from \cite{DI2,DIM}). The $SO(4,4)$ theories are called $SO(4,4)_c$ in \cite{DI2}. Families (O), (I), (II) belong to $SO(4,4)$ and (F) to $SO(5,3)$, and
+\begin{equation}\label{c}c^4=|\tan^3\al\,\tan\ga|.\end{equation}
+\begin{align*}\text{(F)}&\quad c^2=\frac{\sqrt p\,(3-p)}{3p-1},&\text{(I)}&\quad c^2=\frac{3x^2-6x-1}{x(x^2+6x-3)},&\text{(II)}&\quad c^2=\Bigl(\frac{g-1}{g+1}\Bigr)^{3/2}\,\frac{3+2g}{3-2g}.\end{align*}
+In each family $c$ is a monotone function of the parameter. In (F) it takes all values from $1$ to $0$. In (I) it goes from $0$ to $\sqrt2-1$, and $x$ is the variable $x_*$ of \cite{DI2}, their equations (3.6) and (3.7). In (II) we have $c_0<c\le c_1$ with
+\[c_0^2=\frac{(\sqrt{30}-5)^3(15+2\sqrt{30})^2}{525\sqrt5},\quad c_0=0.24973\ldots,\qquad c_1^2=\frac{38-21\sqrt3}{11},\quad c_1=0.38458\ldots .\]
+At $c=c_1$ ($p=5$, $x=2+\sqrt3$) the family (II) meets the family (I). There, by (3.11) of \cite{DI2}, one of the masses of (I) changes its sign. At $c=c_0$ ($p=9$) the potential of (II) goes through zero. For $p>9$ the same formulas give critical points with $V<0$.
+
+\paragraph{How many points a theory has.} By Dall'Agata, Inverso and Marrani \cite[(5.3)]{DIM} the $SO(4,4)$ theories with parameters $c$ and $(1-c)/(1+c)$ are the same, and the inequivalent ones are $0\le c\le\sqrt2-1$. The duality transformation between them moves $H$ to another subgroup of $SO(4)\times SO(4)$. So one has to look for a theory at both values in the list, and for values above $\sqrt2-1$ the list has only (O), which is the same vacuum. The number of inequivalent $H$-invariant critical points with $V>0$ of the $SO(4,4)$ theory is therefore
+\begin{center}$2$ for $0\le c\le c_0$,\quad $3$ for $c_0<c<c_1$,\quad $2$ for $c_1\le c<\sqrt2-1$,\quad $1$ for $c=\sqrt2-1$.\end{center}
+The $SO(5,3)$ theory has one, for every $c$. (At $c=0.31509\ldots$, $p=6.5555\ldots$, the points (O) and (II) of the $SO(4,4)$ theory have the same value of $V$, but different masses.)
+
+\paragraph{Masses.} The table gives $V$ in units of the value $V_{\rm O}$ at the point (O) of the same theory, and the masses of the six invariant scalars in units of $V$. They are computed numerically (\texttt{points.py}). A zero is a Goldstone mode. For (I) the values agree with (3.9) and (3.11) to (3.13) of \cite{DI2}.
+\begin{center}\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{l|l|l|l|l}
+&$c$&$p$&$V/V_{\rm O}$&$m^2/V$ of the six invariant scalars\\\hline
+(O)&all&$1$&$1$&$-2,\ -2,\ 0,\ 1,\ 2,\ 2$\\
+(F)&all&$1$ to $3$&&$-2,\ -\frac23,\ -\frac23,\ \frac43,\ \frac43,\ \frac43$\\
+(I)&0&1.7321&1.17996&$-1.6523,\ -1.6340,\ -1.1547,\ 0,\ 0.8070,\ 2.3094$\\
+(I)&0.2&1.9807&1.22879&$-1.5434,\ -1.5097,\ -1.1012,\ 0,\ 0.8639,\ 2.4216$\\
+(I)&0.34711&3.2885&1.42055&$-1.0625,\ -0.8706,\ -0.8558,\ 0,\ 1.2549,\ 3.0629$\\
+(I)&0.41&13.856&1.86591&$-0.2802,\ -0.1798,\ 0,\ 4.4282,\ 7.4174,\ 9.5178$\\
+(II)&0.36503&5.3667&1.44416&$-1.3138,\ -0.8685,\ 0,\ 1.0888,\ 2.2018,\ 4.7694$\\
+(II)&0.34711&5.7465&1.30564&$-1.7294,\ -1.1255,\ 0,\ 2.0160,\ 2.4589,\ 5.8000$\\
+(II)&0.33627&6&1.21137&$-2,\ -\frac43,\ 0,\ \frac83,\ \frac83,\ \frac{20}3$\\
+(II)&0.26816&8.1673&0.35251&$-8.8351,\ -8.2740,\ 0,\ 9.6074,\ 19.110,\ 38.703$
+\end{tabular}\end{center}
+(The values $c=0.34711$ and $c=0.26816$ are $\tan\omega$ for $\omega=0.3341$ and $\omega=0.262$.) For (II) the computed masses are $m^2=\frac{8\mu}{9-p}V$, where $\mu$ is $0$, $1$, $-\frac{p-3}6$ or a root of
+\[24\mu^3-2(13p-45)\mu^2+(5p^2-42p+69)\mu+5(p-5)(p+3)=0 .\]
+We found this formula by a fit and tested it numerically at seven values of $p$; we did not prove it. By this formula the family (II) has a uniform bound: its lowest mass satisfies $m^2\le-\frac{4(p-3)}{3(9-p)}V\le-\frac23V$. The family (I) has none, since there the tachyons become massless for $c\to\sqrt2-1$ \cite{DI2}. So the word ``negative'' in Theorem~\ref{B} cannot be replaced by a bound $-\mathrm{const}\cdot V$.
+
+\paragraph{Where (II) leaves (I).} This can be seen by hand on the group $SL(2,\R)$ that acts on $f^\perp$ and fixes $e$ and $f$. For a traceless $2\times2$ matrix $W$ with $\tr WZ_0=0$ put $M=WZ_0/(2D)$, $D=S^2-T^2$. Then $[M,Z_0]=W$ and $[M,[M,Z_0]]=2\tr(M^2)Z_0$, so along $M$ the second-order term of $V$ is
+\[F(W)=\tfrac14\bigl(|W_s|^2+\tfrac12|Ww|^2\bigr)-\frac{\lambda}{2D}\tr W^2,\qquad \lambda=\tfrac12S^2+\tfrac18|Z_0w|^2+\tfrac k8\bigl[2T(p-1)-S\Pi-TN\bigr].\]
+Let $W_1=\sm{0&1\\1&0}$ and $W_2=\sm{T&S\\-S&-T}$. The mixed term is $F_{12}=-\frac S8(w_1^2-w_2^2)$. On (I) it vanishes, and $F_{11}=\frac{(p-1)(pz-1)}{8z}$. Moreover the rotation by $\pi$ about $(1,1,0)$, together with $\T\to-\T$, is a symmetry of the vacua (I). Two of the six scalars are odd under it: the Goldstone mode, along the symmetric part of $Z$, and the direction of $W_1$. They are orthogonal, so $W_1$ gives an eigenvector of the mass matrix, with
+\[\frac{m^2}V=\frac{2(pz-1)}{1+z}=-\frac{4(x^2-4x+1)}{x^2-6x+1}.\]
+This is (3.11) of \cite{DI2}. It changes its sign at $x=2+\sqrt3$, that is at $c=c_1$. On (II) we find $F_{11}=0$ and $F_{11}F_{22}-F_{12}^2=-\frac1{64}(p+1)^3(p-5)<0$: as in Step 3 of the proof of Theorem~\ref{B}, a flat direction is tipped by a mixed derivative.
+
+\section{Proof of Theorem \ref{C}}
+By the proof of Theorem~\ref{B} only $p\ne0$ is left. We use (\ref{norm}), $k=\sqrt3\cos(\al-\ga)$, $a_0=\frac14(S^2+T^2-1-2kT)$ and $b_0=\frac12S(T-k)$. By (\ref{Vred})
+\[V=\tfrac12S^2-\tfrac18(1+p^2-6p)+\tfrac12kT(p-1)+\tfrac12(a_0N+b_0\Pi).\]
+The derivatives along $w$, $q$, $\sigma_1$, $\sigma_3$ and $t$ and the constraint (\ref{R}) give, where the first equation has been used in the second, third and fourth,
+\begin{align}
+&(a_0+b_0\sigma_1)w=0;\label{Ew}\\
+&1+N-p^2+2kT(p+1)+k(S\Pi+TN)=0;\label{Eq}\\
+&2ST+STN+\tfrac12(S^2+T^2)\Pi+kS(p-1)-\tfrac12k(T\Pi+SN)=0;\label{Er}\\
+&(w_1^2-w_2^2)\,T(k-T)=0;\label{Es}\\
+&\cos2\ga\,\bigl[3S^2+\tfrac34((S^2+T^2)N+2ST\Pi)\bigr]+\tfrac14\cos2\al\,(1+N+p^2-6p)\notag\\
+&\qquad+\tfrac{\sqrt3}2\cos(\al+\ga)\,[2T(p-1)-S\Pi-TN]=0;\label{Et}\\
+&\sin2\ga\,(S^2-T^2)=\tfrac p3\sin2\al.\label{ER}\end{align}
+We also have $\sqrt3k\cos(\al+\ga)=\frac32(\cos2\al+\cos2\ga)$ and $k^2=\frac32(1+\cos(2\al-2\ga))$. Four operations do not change the class of $\T$: a rotation by $\pi/2$ in the plane changes the signs of $S$ and $\Pi$; $(S,T,\ga)\to(-S,-T,\ga+\pi)$ changes nothing; (S2) is $(\al,\ga)\to(\frac\pi2-\al,\frac\pi2-\ga)$; (S3) is $(\al,\ga)\to(-\al,-\ga)$. So the signs of $S$, $T$, $\cos2\al$ and $\sin2\al$ can be chosen.
+
+\emph{The case $w=0$.} (\ref{Eq}) is $(p+1)(p-1-2kT)=0$. If $p=-1$, then $V\le0$ by Step~5. So $2kT=p-1$, and (\ref{Er}) is $S(2T+k(p-1))=0$.
+If $S\ne0$, then $p-1=2kT=-k^2(p-1)$, so $p=1$ and $T=0$, and (\ref{Et}), (\ref{ER}) say $3S^2(\cos2\ga,\sin2\ga)=(\cos2\al,\sin2\al)$. This is (O).
+If $S=0$, then $T\ne0$, because otherwise (\ref{ER}) and (\ref{Et}) give $\sin2\al=\cos2\al=0$. Put $\tau=T^2$ and $m=(p-1)^2$. (\ref{Et}) and (\ref{ER}) give $\cos2\ga=-A_1\cos2\al$ and $\sin2\ga=-B_1\sin2\al$ with $A_1=1+\frac{m-4p}{12\tau}$ and $B_1=\frac p{3\tau}$ (for $p=1$ we have $k=0$, and then $\cos2\al=\cos2\ga=0$, $T^2=\frac13$). From $\cos^2+\sin^2=1$ for both angles we get $1+\cos(2\al-2\ga)=\frac{(A_1-1)(1-B_1)}{A_1+B_1}$. ($A_1+B_1=\frac{12\tau+m}{12\tau}>0$, and $A_1=B_1$ would give $A_1=B_1=1$, $k=0$ and $p=1$.) Since $\frac23k^2\tau=\frac m6$, this becomes $(m+4p)(6\tau+m-2p)=0$, and $m+4p=(p+1)^2\ne0$. So $6\tau=4p-p^2-1$. It follows that $\cos^22\al=\frac{4(p-1)^2}{(p+1)^2}$, which is at most $1$ exactly for $\frac13\le p\le3$. (S1) is $p\to1/p$, up to a factor. This is (F).
+
+\emph{The case $w\ne0$.} By (\ref{Ew}) either $w$ is parallel to $(1,1)$ or $(1,-1)$ with $a_0\pm b_0=0$, or $a_0=b_0=0$. If $a_0=b_0=0$ and $S=0$, we can rotate $w$ into $(1,1)$. So there are two branches.
+
+\emph{First branch: $w\parallel(1,1)$ after a rotation, $a_0+b_0=0$, $\Pi=N$.} Put $E=S+T$ and $z=E^2$. Then $E^2-2kE-1=0$, so $z>0$ and $k^2=\frac{(z-1)^2}{4z}$. (\ref{Eq}) and (\ref{Er}) are $\frac12N(z+1)=(p+1)(p-1-2kT)=-4ST-2kS(p-1)$. The difference is a quadratic equation for $T$ with the roots $T=\frac{z+p}{2E}$ and $T=\frac{(1-p)E}2$.
+
+Let $T=\frac{z+p}{2E}$. Then $N=\frac{(p+1)(p-z)}z$, $S^2-T^2=-p$ and $V=\frac{p(z+1)^2}{8z}$, so $p>0$ and $p>z$. (\ref{ER}) and (\ref{Et}) are $\sin2\ga=-\frac13\sin2\al$ and
+\[3\cos2\ga\,[p(1+z)+3z-z^2]+\cos2\al\,[p(1+z)+1+5z]=0 .\]
+If $\cos2\al\ne0$, the first bracket is not zero, since the second is positive. We eliminate the angles with the formula for $k^2$ and get $p=\frac{z-1}2<z$, a contradiction. If $\cos2\al=0$, then $k^2=1$, so $z^2-6z+1=0$, and the equation gives $p=\frac{3z-1}{z+1}$, which is less than $z$, a contradiction. (For $z=1$ we have $k=0$, $\sin2\al=0$, and (\ref{Et}) gives $p=0$.)
+
+Let $T=\frac{(1-p)E}2$. Then $S=\frac{(1+p)E}2$, $N=p^2-1$, $S^2-T^2=pz$ and $V=\frac{p(z+1)}2$, so $p>1$. (\ref{ER}) and (\ref{Et}) are $\sin2\ga=\frac{\sin2\al}{3z}$ and
+\[3z\cos2\ga\,[(p+1)(z-1)-2(p-1)]+\cos2\al\,[(p-3)(z-1)-6z(p-1)]=0 .\]
+Let $\cos2\al\neq0$ and $\cos2\ga=\frac{\varrho}{3z}\cos2\al$. If $\varrho\ne-1$, the formula for $k^2$ becomes $(\varrho+1)(z^2-8z-1)=2(9z^2-1)$, and with the last equation $p=\frac{1+5z}{1-3z}$. So $z<\frac13$, and $\cos^22\al=\frac{(1+8z-z^2)^2}{32z(z+1)}$. This is at most $1$ exactly for $z+\frac1z\le14$, since $1-\cos^22\al=\frac{(z-1)^2(14z-z^2-1)}{32z(z+1)}$. With $z=\frac{(x-1)^2}{x^2+6x+1}$, $1<x<3+2\sqrt2$, this is (I); the condition is $3x^2-6x-1\ge0$. The other cases do not occur: $\varrho=-1$ needs $z=\frac13$, and then the last equation has no solution $p$. If $\cos2\al=0$, then either $z=\frac13$ and $\cos(2\al-2\ga)=1$, which contradicts $k^2=\frac13$, or $z^2-8z-1=0$ and $p=\frac{z+1}{3-z}<0$. If $z=1$, then $p=-3$.
+
+\emph{Second branch: $a_0=b_0=0$, $S\ne0$.} Then $k=T$ and $S^2=1+T^2$. (\ref{Er}) gives $S\Pi=-2T(p+1)-TN$, and then (\ref{Eq}) gives $N=p^2-1$, so $|p|>1$ and $S\Pi=-T(p+1)^2$. Now $V=\frac18(3+6p-p^2+4pT^2)$ is negative for $p<-1$, so $p>1$. (\ref{ER}) is $\sin2\ga=\frac p3\sin2\al$, and (\ref{Et}) becomes
+\[\cos2\ga\,\bigl[\tfrac34(p+1)(p+3)-3pT^2\bigr]+\tfrac12p(p+3)\cos2\al=0 .\]
+Let $\cos2\al\ne0$ and $\cos2\ga=-\frac{pr}3\cos2\al$. With $T^2=\frac32(1+\cos(2\al-2\ga))$ the elimination gives $(r+1)((1-p)r+2)=0$, so $r=-1$ or $r=\frac2{p-1}$. For $r=-1$ we get $p=3$ and $T^2=3$. For $r=\frac2{p-1}$ we get $T^2=\frac{p+3}{2p}$ and $\cos^22\al=\frac{(p+3)(p-1)^2}{p^2(p+1)}$. The vector $w$ exists if and only if $|\Pi|\le N$, that is $T^2(p+1)^2\le(1+T^2)(p-1)^2$. This is false for $r=-1$ ($48\le16$). For $r=\frac2{p-1}$ it says $(p+3)(p+1)\le3(p-1)^2$, so $p\ge5$. Then $V=\frac18(9-p)(1+p)>0$ means $p<9$. This is (II). If $\cos2\al=0$, then $\cos2\ga=0$ or the bracket is zero. The first gives $p=3$, $T^2=3$, which is excluded as before, and the second gives $T^2=\frac{p+3}2$ and $p=1$, $N=0$.
+
+In all cases (\ref{Es}) holds. Conversely, insertion shows that the tensors of the list satisfy all equations (see also \texttt{points.py}).
+
+\emph{The theory.} By a shift of $w$ and an element of $SL(2,\R)$ on $f^\perp$ we can make $w=0$ and $Z_0$ antidiagonal, since $\det Z_0=T^2-S^2\ne0$. The tensor is then of $SL(8)$ type, see Section~\ref{proofsector}, with $\theta=\diag(\theta_1^{\,3},\theta_2^{\,3},\theta_7,\theta_8)$ and $\bar\xi=\kappa\,\theta^{-1}$, where $\theta_1\theta_2=-\frac p3\cos^2\al$, $\theta_7\theta_8=(T^2-S^2)\cos^2\ga$ and $\kappa=\frac p3\cos\al\sin\al$. The signs give $SO(4,4)$ for $S^2>T^2$ and $SO(5,3)$ for $S^2<T^2$. With $c^4=\kappa^4/|\det\theta|$ and (\ref{ER}) we get (\ref{c}), and the closed forms of $c$ follow by insertion. The factors in the formula for (II) increase with $g$. For (F) the logarithmic derivative of $c^4$ is $-\frac{3(p+1)^2}{p(3-p)(3p-1)}$. For (I) that of $c^8$ with respect to $z$ has the sign of $(1-3z)(1-z)$. So $c$ is monotone. This proves Theorem~\ref{C}.\qed
+
+\section{Proof of Lemma \ref{sector}}\label{proofsector}
+\emph{Counting.} Under $SL(3)\times SL(6)\subset E_{7(7)}$ and $SL(6)\supset SL(3)\times SL(3)\times\R_t$ with $\mathbf6=(3,1)_1+(1,3)_{-1}$, and with one factor $SO(3)$ of $H$ in each of the last two groups $SL(3)$, we have $\mathbf{912}=(8,20)+(3,84)+(\bar3,\overline{84})+(1,70)+(1,\overline{70})+(3,6)+(\bar3,\bar6)+(6,\bar6)+(\bar6,6)$. The representations $20$ and $84$ contain two invariants of $H$ each, $6$ and $70$ none. This gives $28=8_{-3}+3_{-1}+\bar3_{-1}+3_1+\bar3_1+8_3$, which is the first statement. The scale of each of the six parts is free.
+
+\emph{Potential.} $V$ is an $SO(3)$-invariant quadratic form in two tensors of spin two ($X_s,Y_s$) and six vectors ($x,y,a,b,c,d$). So it is fixed by its values for $X_s,Y_s\parallel E_{12}+E_{21}$ and all vectors parallel to $e_3$. These tensors, with eight parameters, are the gaugings of $SL(8)$ type with $\theta=\diag(\theta_1^{\,3},\theta_2^{\,3},\theta_7,\theta_8)$ and $\bar\xi=\diag(\xi_1^{\,3},\xi_2^{\,3},\xi_7,\xi_8)$, where the exponent means that the entry is repeated three times, with
+$a_3=-\sqrt3\theta_1$, $b_3=\sqrt3\theta_2$, $Y_{12}=\theta_7$, $Y_{21}=-\theta_8$, $c_3=\sqrt3\xi_2$, $d_3=-\sqrt3\xi_1$, $X_{12}=\xi_8$, $X_{21}=-\xi_7$. For them $8V=2\,\tr\theta^2-(\tr\theta)^2+2\,\tr\bar\xi^2-(\tr\bar\xi)^2$. (There is no mixed term. It would be a combination of $\tr\theta\bar\xi$ and $\tr\theta\,\tr\bar\xi$, which change sign under $(\theta,\bar\xi)\to(\bar\xi,-\theta)$, while $V=-\frac34|A_1|^2+\frac1{24}|A_2|^2$ is invariant under phases of $A_1$ and of $A_2$, and these contain this map.) This is (\ref{V}).
+
+\emph{Constraint.} By Schur's lemma we can treat each type of representation of $H$ in the $\mathbf{56}$ alone, with multiplicity spaces (weights of $t$ as index)
+\[\begin{array}{l|l|l}H&\text{in }\mathbf{56}&\text{in }\mathbf{133}\\\hline(1,1)&1_3+1_{-3}&8_0+1_0\\(3,1)&3_1+\bar3_{-1}&1_0+3_{-2}+\bar3_2\\(1,3)&3_{-1}+\bar3_1&1_0+3_2+\bar3_{-2}\\(3,3)&1_1+1_{-1}&1_2+1_{-2}+3_0+\bar3_0\end{array}\]
+By $GL(3)$ covariance the row $(1,1)$ of $\T$ consists of $X$ and $Y$, and the constraint $\Omega^{MN}\T_M{}^\al\T_N{}^\beta=0$ says $X\wedge Y=0$. The row $(3,1)$ contains $b,c,X,Y$ only. Its equations are $Xc=0$, $X^Tb=0$, $Y^Tb=0$, $Yc=0$ and one matrix equation $XY=\mu(cb^T-(b\cdot c)\mathbf1)$. The row $(1,3)$ gives the same with $a,d$ in the place of $c,b$. The row $(3,3)$ is $(c,d)$ on $1_1$ and $(a,b)$ on $1_{-1}$, and gives $a\times c=0$, $b\times d=0$, $cb^T=\lambda ad^T$. The constants $\lambda=1$ and $\mu=\frac13$ follow from the gaugings with $\theta\bar\xi\propto\mathbf1$ above. That all other coefficients are non-zero, and that these are $28+21+21+15-9=76$ independent equations which are equivalent to the full quadratic constraint, is confirmed by a computation with exact integers (\texttt{sector.py}).\qed
+
+\section*{Programs}
+The programs are in the folder \texttt{programs} of the repository
+\begin{center}\small\url{https://github.com/arhancanli/quantavane-four-dimensional-supergravity-de-sitter}\end{center}
+\texttt{sector.py} checks Lemma~\ref{sector} with exact integers in the $SL(8)$ basis of the $\mathbf{56}$: the 28 tensors, the linear constraint, the action of $GL(3)$, (\ref{V}) as an identity of quadratic forms, and the full quadratic constraint. \texttt{proof.py} checks the identities of the proofs of Theorems~\ref{B} and~\ref{C} in exact rational arithmetic at random points. \texttt{points.py} inserts the closed forms of Section~\ref{list} into the potential with all 70 scalar fields, in floating point, computes the masses, and tests the equivalence of $c$ and $(1-c)/(1+c)$. \texttt{published.py} finds the points (I) and (II) in the potential (3.41) printed in \cite{KN2}. \texttt{search.py} looks for further points from random starts and finds none. Each program contains controls, that is, wrong statements that it has to reject. The proof of Theorem~\ref{B} is by hand; only the last sentence of the proof of Lemma~\ref{sector} uses a program.
+
+\section*{Search for earlier work}
+On 24 December 2026 we read the titles of all papers that cite \cite{BLR,BGR1,KN1,DI2,BGR2,KN2} according to INSPIRE, and of a part of those that cite \cite{DI1,DIM}. We also made keyword searches there and in DataCite, and we looked at the titles in the arXiv section hep-th from October to 23 December 2026 and at GitHub. We opened the papers that seemed close. On 30 December 2026 we looked again at the papers that cite \cite{DI2,BGR2,KN2}, at the titles in hep-th of December 2026, at DataCite for 23 to 30 December and at the issues of OpenRSI-Foundation/physics-commons on GitHub. We did not find Theorem~\ref{B} or the family (II). Not searched were Semantic Scholar, OpenAlex, HAL, Zenodo and, apart from \cite{Bi,Kl}, theses that are not on the arXiv, and some papers that we cite were read only in part. We are grateful for hints.
+
+\section*{Statement on the use of artificial intelligence, and status}
+Artificial intelligence was used for assistance. The author takes responsibility for the content. The paper has not been peer reviewed. The proofs have not been formalized in a proof assistant.
+
+\begin{thebibliography}{99}\small\setlength{\itemsep}{1pt}
+\bibitem{BGR1} A.~Borghese, A.~Guarino, D.~Roest, All $G_2$ invariant critical points of maximal supergravity, arXiv:1209.3003.
+\bibitem{BGR2} A.~Borghese, A.~Guarino, D.~Roest, Triality, periodicity and stability of $SO(8)$ gauged supergravity, arXiv:1302.6057.
+\bibitem{Bi} S.~Bielleman, Stability in maximal supergravity, master thesis, University of Groningen, 2014.
+\bibitem{BLR} A.~Borghese, R.~Linares, D.~Roest, Minimal stability in maximal supergravity, arXiv:1112.3939.
+\bibitem{C1} A.~Canli, An instability theorem for de Sitter points in the $SO(3)\times\mathbb Z_2$ sector of four-dimensional maximal supergravity, preprint, version 2.0, 26 December 2026, \url{https://github.com/arhancanli/quantavane-maximal-supergravity-so3-sector}.
+\bibitem{DI1} G.~Dall'Agata, G.~Inverso, On the vacua of $N=8$ gauged supergravity in 4 dimensions, Nucl.\ Phys.\ B 859 (2012) 70, arXiv:1112.3345.
+\bibitem{DI2} G.~Dall'Agata, G.~Inverso, de Sitter vacua in $N=8$ supergravity and slow-roll conditions, arXiv:1211.3414.
+\bibitem{DIM} G.~Dall'Agata, G.~Inverso, A.~Marrani, Symplectic deformations of gauged maximal supergravity, arXiv:1405.2437.
+\bibitem{DIT} G.~Dall'Agata, G.~Inverso, M.~Trigiante, Evidence for a family of $SO(8)$ gauged supergravity theories, Phys.\ Rev.\ Lett.\ 109 (2012) 201301, arXiv:1209.0760.
+\bibitem{DGR} G.~Dibitetto, A.~Guarino, D.~Roest, Charting the landscape of $N=4$ flux compactifications, JHEP 1103 (2011) 137, arXiv:1102.0239.
+\bibitem{dWST2} B.~de~Wit, H.~Samtleben, M.~Trigiante, The maximal $D=4$ supergravities, JHEP 0706 (2007) 049, arXiv:0705.2101.
+\bibitem{HW} C.~M.~Hull, Phys.\ Lett.\ B 142 (1984) 39 and 148 (1984) 297; C.~M.~Hull, N.~P.~Warner, Nucl.\ Phys.\ B 253 (1985) 675.
+\bibitem{KLPS} R.~Kallosh, A.~D.~Linde, S.~Prokushkin, M.~Shmakova, Gauged supergravities, de Sitter space and cosmology, Phys.\ Rev.\ D 65 (2002) 105016, arXiv:hep-th/0110089.
+\bibitem{Kl} R.~Klein, The vacuum structure of $SO(p,q)$ gauged maximal supergravity in four dimensions, master thesis, University of Groningen, 2014.
+\bibitem{KN1} H.~Kodama, M.~Nozawa, Classification and stability of vacua in maximal gauged supergravity, JHEP 1301 (2013) 045, arXiv:1210.4238.
+\bibitem{KN2} H.~Kodama, M.~Nozawa, Inflation in maximal gauged supergravities, arXiv:1502.01378.
+\end{thebibliography}
+\end{document}
